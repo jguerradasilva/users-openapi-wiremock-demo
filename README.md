@@ -112,7 +112,7 @@ Contributions are welcome. Please keep the OpenAPI contract, implementation, and
 
 ## 📄 License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+No license has been specified yet. All rights are reserved unless the repository owner adds a license file.
 
 ## 👤 Author
 
